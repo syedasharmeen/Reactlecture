@@ -1,0 +1,32 @@
+create git account
+from vs code ye sb command krna git ki after create repository in git web
+git init
+
+git add  .
+
+git commit -m " test this app"
+
+git remote add origin https://github.com/username/flutterapp.git
+
+git push or 
+
+git push --set-upstream origin master
+
+git checkout -b my_new_branch
+git push --set-upstream origin one
+git commit
+
+
+push after changes 
+
+git add .
+git commit -m "Commit message"
+git push 
+
+
+
+
+phr vercel ko got sy connect krwana ha login na b ho tb b direct hojyga
+phr sary project import krna ha 
+branch ka issue ho tw github sy jakr branch change kr lyn 
+phr host kryn

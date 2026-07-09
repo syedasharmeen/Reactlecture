@@ -1,0 +1,4 @@
+npm install react-bootstrap bootstrap
+
+
+https://react-bootstrap.netlify.app/docs/components/table

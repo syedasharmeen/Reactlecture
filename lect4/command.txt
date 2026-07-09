@@ -1,0 +1,24 @@
+npm i -D react-router-dom@latest
+its a 3rd party component
+
+router/browser router hashrouter for old browser
+
+route
+link
+navlink it is used for style purposed
+href =>to
+
+useparam() get the parameter from browser
+usenavigate() no navigate another page
+
+
+
+<a href="abc.html">go for it</a>
+<nav>
+<link to="/abc">go for it </link>
+<nav>
+<navlink></navlink>
+
+shortcut
+
+rfce enter press

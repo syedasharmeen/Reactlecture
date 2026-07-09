@@ -1,0 +1,30 @@
+import React, { useState, useEffect } from 'react';
+
+function App() {
+  const [greet, setGreet] = useState('');
+  const [backgroundColor, setBackgroundColor] = useState('');
+
+  useEffect(() => {
+    const curre = new Date().getHours();
+
+    if (curre >= 1 && curre < 12) {
+      setGreet('Good Morning');
+      setBackgroundColor('lightyellow'); // Set morning background color
+    } else if (curre >= 12 && curre < 19) {
+      setGreet('Good Afternoon');
+      setBackgroundColor('lightblue'); // Set afternoon background color
+    } else {
+      setGreet('Good Evening');
+      setBackgroundColor('darkblue'); // Set evening background color
+    }
+  }, []);
+
+  return (
+    <div style={{ backgroundColor: backgroundColor }}>
+      <h1>{greet}</h1>
+      {/* Your other components and content */}
+    </div>
+  );
+}
+
+export default App;

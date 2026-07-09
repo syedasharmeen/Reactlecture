@@ -1,0 +1,58 @@
+import React from 'react';
+import './styles.css';
+
+// Functional component for Header
+const Header = () => {
+  return (
+    <header className="header">
+      <img src="header-image.jpg" alt="Header" />
+    </header>
+  );
+};
+
+// Functional component for Navbar
+const Navbar = () => {
+  return (
+    <nav className="navbar">
+      <ul className="navbar-list">
+        <li><a href="#" className="navbar-link">Home</a></li>
+        <li><a href="#" className="navbar-link">About</a></li>
+        <li><a href="#" className="navbar-link">Gallery</a></li>
+        <li><a href="#" className="navbar-link">Contact</a></li>
+      </ul>
+    </nav>
+  );
+};
+
+// Functional component for Gallery
+const Gallery = () => {
+  return (
+    <section className="gallery">
+      <h2>Gallery</h2>
+      {/* Your gallery images would go here */}
+    </section>
+  );
+};
+
+// Functional component for Footer
+const Footer = () => {
+  return (
+    <footer className="footer">
+      <p className="footer-text">&copy; 2024 Your Website. All rights reserved.</p>
+    </footer>
+  );
+};
+
+// Main functional component representing the entire web page
+const App = () => {
+  return (
+    <div className="app">
+      <Header />
+      <Navbar />
+      <Gallery />
+      <Footer />
+    </div>
+  );
+};
+
+export default App;

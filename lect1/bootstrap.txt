@@ -1,0 +1,68 @@
+add bootstrap 
+
+install react bootstrap too
+
+npm install --save bootstrap react-bootstrap
+
+
+import { Carousel } from 'react-bootstrap';
+function SimpleCarousel() {
+   return (
+      <Carousel fade indicators={false} controls={false}>
+         <Carousel.Item>
+            <img
+               className="d-block w-100"
+               src="react_bootstrap_carousel_slide1.png"
+               alt="First slide"
+            />
+            <Carousel.Caption>
+               <h3>React Bootstrap</h3>
+               <p>React component library providing bootstrap components</p>
+            </Carousel.Caption>
+         </Carousel.Item>
+         <Carousel.Item>
+            <img
+               className="d-block w-100"
+               src="react_bootstrap_carousel_slide2.png"
+               alt="Second slide"
+            />
+            <Carousel.Caption>
+               <h3>Button</h3>
+               <p>React Bootstrap button component</p>
+            </Carousel.Caption>
+         </Carousel.Item>
+         <Carousel.Item>
+            <img
+               className="d-block w-100"
+               src="react_bootstrap_carousel_slide3.png"
+               alt="Third slide"
+            />
+            <Carousel.Caption>
+               <h3>Carousel</h3>
+               <p>React bootstrap Carousel component</p>
+            </Carousel.Caption>
+         </Carousel.Item>
+      </Carousel>
+   );
+}
+export default SimpleCarousel;
+
+
+app.js
+
+
+import './App.css'
+import "bootstrap/dist/css/bootstrap.min.css";
+import SimpleCarousel from './Components/SimpleCarousel'
+function App() {
+   return (
+      <div className="container">
+         <div style={{ padding: "10px" }}>
+            <div style={{ width: "400px", height: "400px", backgroundColor: "skyblue" }}>
+               <SimpleCarousel />
+            </div>
+         </div>
+      </div>
+   );
+}
+export default App;

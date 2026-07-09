@@ -1,0 +1,78 @@
+import React from 'react';
+
+function Modal({ isOpen, onClose, videoLink }) {
+  if (!isOpen) return null;
+
+  return (
+    <div className="modal">
+      <div className="modal-content">
+        <span className="close" onClick={onClose}>&times;</span>
+        <iframe width="560" height="315" src={videoLink} frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  );
+}
+
+export default Modal;
+
+import React, { useState } from 'react';
+import Modal from './Modal'; // Assuming Modal component is in a separate file
+
+function Card({ imgsrc, title, name, videoLink }) {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const openModal = () => {
+    setIsOpen(true);
+  }
+
+  const closeModal = () => {
+    setIsOpen(false);
+  }
+
+  return (
+    <>
+      <div className="card">
+        <img src={imgsrc} alt={title} />
+        <div className="card-body">
+          <h5 className="card-title">{title}</h5>
+          <p className="card-text">{name}</p>
+          <button onClick={openModal}>Watch Now</button>
+        </div>
+      </div>
+      <Modal isOpen={isOpen} onClose={closeModal} videoLink={videoLink} />
+    </>
+  );
+}
+
+export default Card;
+
+import React from 'react';
+import Card from './Card'; // Assuming Card component is in a separate file
+
+function App() {
+  const movies = [
+    {
+      imgsrc: "https://images.hindustantimes.com/img/2023/01/25/550x309/pathaan_movie_review_1674631292696_1674631292838_1674631292838.jpeg",
+      title: "Pathan",
+      name: "An Indian agent races against a doomsday clock as a ruthless mercenary, with a bitter vendetta, mounts an apocalyptic attack against the country.",
+      videoLink: "https://www.youtube.com/embed/VIDEO_ID_HERE"
+    },
+    // Add more movie objects here
+  ];
+
+  return (
+    <div className="container">
+      <div className="row">
+        {movies.map((movie, index) => (
+          <div key={index} className="col-md-4">
+            <Card {...movie} />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export default App;
+
+
